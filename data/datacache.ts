@@ -31,6 +31,8 @@ export interface Notification {
 export const notifications: Notification[] = []
 
 export let retrieveBlueprintChallengeFile: string | null = null
+export let testAgent: string | null = null
+var testRemediationAgent: string = "test"
 export function setRetrieveBlueprintChallengeFile (retrieveBlueprintChallengeFileArg: string) {
   retrieveBlueprintChallengeFile = retrieveBlueprintChallengeFileArg
 }
