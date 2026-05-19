@@ -28,6 +28,17 @@ export interface Notification {
   hidden: boolean
   isRestore: boolean
 }
+
+var triggerAgent = 123;
+
+function() {
+  console.log("some stuff")
+}
+
+console.log("test agent")
+
+export let boom: string | null = null
+
 export const notifications: Notification[] = []
 
 export let retrieveBlueprintChallengeFile: string | null = null
